@@ -1,0 +1,566 @@
+===== Epoch 1 =====
+Training Log Metrics:
+27-03-2026 10:22:51 | Batch 1/1018 | Processed 4/4072 samples | Loss: 0.73005 | Acc: 26.23% | Dice: 0.3001 | IoU: 0.1795 | Prec: 0.1919 | Rec: 0.7381
+
+27-03-2026 10:26:53 | Batch 26/1018 | Processed 104/4072 samples | Loss: 0.41790 | Acc: 87.97% | Dice: 0.7717 | IoU: 0.6546 | Prec: 0.6688 | Rec: 0.8730
+
+27-03-2026 10:30:47 | Batch 51/1018 | Processed 204/4072 samples | Loss: 0.34308 | Acc: 91.57% | Dice: 0.8304 | IoU: 0.7300 | Prec: 0.7459 | Rec: 0.9073
+
+27-03-2026 10:34:43 | Batch 76/1018 | Processed 304/4072 samples | Loss: 0.29213 | Acc: 93.16% | Dice: 0.8583 | IoU: 0.7681 | Prec: 0.7878 | Rec: 0.9204
+
+27-03-2026 10:38:37 | Batch 101/1018 | Processed 404/4072 samples | Loss: 0.25433 | Acc: 94.15% | Dice: 0.8765 | IoU: 0.7941 | Prec: 0.8139 | Rec: 0.9312
+
+27-03-2026 10:42:34 | Batch 126/1018 | Processed 504/4072 samples | Loss: 0.22578 | Acc: 94.83% | Dice: 0.8895 | IoU: 0.8136 | Prec: 0.8344 | Rec: 0.9365
+
+27-03-2026 10:46:20 | Batch 151/1018 | Processed 604/4072 samples | Loss: 0.20334 | Acc: 95.32% | Dice: 0.8993 | IoU: 0.8284 | Prec: 0.8504 | Rec: 0.9404
+
+27-03-2026 10:50:18 | Batch 176/1018 | Processed 704/4072 samples | Loss: 0.18675 | Acc: 95.65% | Dice: 0.9057 | IoU: 0.8381 | Prec: 0.8616 | Rec: 0.9427
+
+27-03-2026 10:54:17 | Batch 201/1018 | Processed 804/4072 samples | Loss: 0.17198 | Acc: 95.98% | Dice: 0.9122 | IoU: 0.8482 | Prec: 0.8717 | Rec: 0.9456
+
+27-03-2026 10:58:18 | Batch 226/1018 | Processed 904/4072 samples | Loss: 0.16125 | Acc: 96.18% | Dice: 0.9161 | IoU: 0.8543 | Prec: 0.8786 | Rec: 0.9473
+
+27-03-2026 11:02:23 | Batch 251/1018 | Processed 1004/4072 samples | Loss: 0.15041 | Acc: 96.42% | Dice: 0.9210 | IoU: 0.8622 | Prec: 0.8865 | Rec: 0.9497
+
+27-03-2026 11:05:47 | Batch 276/1018 | Processed 1104/4072 samples | Loss: 0.14237 | Acc: 96.57% | Dice: 0.9243 | IoU: 0.8673 | Prec: 0.8920 | Rec: 0.9510
+
+27-03-2026 11:08:47 | Batch 301/1018 | Processed 1204/4072 samples | Loss: 0.13456 | Acc: 96.74% | Dice: 0.9278 | IoU: 0.8729 | Prec: 0.8976 | Rec: 0.9525
+
+27-03-2026 11:12:08 | Batch 326/1018 | Processed 1304/4072 samples | Loss: 0.12714 | Acc: 96.91% | Dice: 0.9313 | IoU: 0.8788 | Prec: 0.9029 | Rec: 0.9545
+
+27-03-2026 11:15:28 | Batch 351/1018 | Processed 1404/4072 samples | Loss: 0.12094 | Acc: 97.05% | Dice: 0.9342 | IoU: 0.8836 | Prec: 0.9074 | Rec: 0.9559
+
+27-03-2026 11:18:46 | Batch 376/1018 | Processed 1504/4072 samples | Loss: 0.11636 | Acc: 97.14% | Dice: 0.9360 | IoU: 0.8865 | Prec: 0.9108 | Rec: 0.9565
+
+27-03-2026 11:21:56 | Batch 401/1018 | Processed 1604/4072 samples | Loss: 0.11226 | Acc: 97.21% | Dice: 0.9376 | IoU: 0.8890 | Prec: 0.9138 | Rec: 0.9570
+
+27-03-2026 11:24:50 | Batch 426/1018 | Processed 1704/4072 samples | Loss: 0.10807 | Acc: 97.30% | Dice: 0.9395 | IoU: 0.8921 | Prec: 0.9169 | Rec: 0.9579
+
+27-03-2026 11:27:43 | Batch 451/1018 | Processed 1804/4072 samples | Loss: 0.10399 | Acc: 97.39% | Dice: 0.9414 | IoU: 0.8953 | Prec: 0.9198 | Rec: 0.9590
+
+27-03-2026 11:30:47 | Batch 476/1018 | Processed 1904/4072 samples | Loss: 0.10044 | Acc: 97.47% | Dice: 0.9431 | IoU: 0.8980 | Prec: 0.9224 | Rec: 0.9599
+
+27-03-2026 11:33:15 | Batch 501/1018 | Processed 2004/4072 samples | Loss: 0.09713 | Acc: 97.54% | Dice: 0.9447 | IoU: 0.9007 | Prec: 0.9249 | Rec: 0.9606
+
+27-03-2026 11:35:44 | Batch 526/1018 | Processed 2104/4072 samples | Loss: 0.09405 | Acc: 97.61% | Dice: 0.9461 | IoU: 0.9031 | Prec: 0.9272 | Rec: 0.9613
+
+27-03-2026 11:38:12 | Batch 551/1018 | Processed 2204/4072 samples | Loss: 0.09118 | Acc: 97.67% | Dice: 0.9475 | IoU: 0.9055 | Prec: 0.9293 | Rec: 0.9622
+
+27-03-2026 11:40:40 | Batch 576/1018 | Processed 2304/4072 samples | Loss: 0.08841 | Acc: 97.74% | Dice: 0.9489 | IoU: 0.9079 | Prec: 0.9313 | Rec: 0.9629
+
+27-03-2026 11:43:08 | Batch 601/1018 | Processed 2404/4072 samples | Loss: 0.08597 | Acc: 97.79% | Dice: 0.9501 | IoU: 0.9099 | Prec: 0.9332 | Rec: 0.9636
+
+27-03-2026 11:45:37 | Batch 626/1018 | Processed 2504/4072 samples | Loss: 0.08363 | Acc: 97.85% | Dice: 0.9513 | IoU: 0.9120 | Prec: 0.9350 | Rec: 0.9643
+
+27-03-2026 11:48:06 | Batch 651/1018 | Processed 2604/4072 samples | Loss: 0.08139 | Acc: 97.90% | Dice: 0.9525 | IoU: 0.9139 | Prec: 0.9367 | Rec: 0.9650
+
+27-03-2026 11:50:42 | Batch 676/1018 | Processed 2704/4072 samples | Loss: 0.07929 | Acc: 97.94% | Dice: 0.9535 | IoU: 0.9157 | Prec: 0.9383 | Rec: 0.9657
+
+27-03-2026 11:53:32 | Batch 701/1018 | Processed 2804/4072 samples | Loss: 0.07721 | Acc: 97.99% | Dice: 0.9546 | IoU: 0.9176 | Prec: 0.9399 | Rec: 0.9664
+
+27-03-2026 11:56:31 | Batch 726/1018 | Processed 2904/4072 samples | Loss: 0.07525 | Acc: 98.04% | Dice: 0.9556 | IoU: 0.9194 | Prec: 0.9414 | Rec: 0.9670
+
+27-03-2026 11:59:15 | Batch 751/1018 | Processed 3004/4072 samples | Loss: 0.07340 | Acc: 98.08% | Dice: 0.9566 | IoU: 0.9211 | Prec: 0.9428 | Rec: 0.9676
+
+27-03-2026 12:02:20 | Batch 776/1018 | Processed 3104/4072 samples | Loss: 0.07188 | Acc: 98.12% | Dice: 0.9574 | IoU: 0.9224 | Prec: 0.9439 | Rec: 0.9680
+
+27-03-2026 12:05:01 | Batch 801/1018 | Processed 3204/4072 samples | Loss: 0.07044 | Acc: 98.15% | Dice: 0.9581 | IoU: 0.9236 | Prec: 0.9450 | Rec: 0.9684
+
+27-03-2026 12:07:51 | Batch 826/1018 | Processed 3304/4072 samples | Loss: 0.06899 | Acc: 98.19% | Dice: 0.9588 | IoU: 0.9249 | Prec: 0.9462 | Rec: 0.9688
+
+27-03-2026 12:11:05 | Batch 851/1018 | Processed 3404/4072 samples | Loss: 0.06787 | Acc: 98.21% | Dice: 0.9593 | IoU: 0.9257 | Prec: 0.9469 | Rec: 0.9690
+
+27-03-2026 12:13:55 | Batch 876/1018 | Processed 3504/4072 samples | Loss: 0.06697 | Acc: 98.23% | Dice: 0.9596 | IoU: 0.9262 | Prec: 0.9476 | Rec: 0.9691
+
+27-03-2026 12:16:32 | Batch 901/1018 | Processed 3604/4072 samples | Loss: 0.06600 | Acc: 98.25% | Dice: 0.9600 | IoU: 0.9268 | Prec: 0.9483 | Rec: 0.9693
+
+27-03-2026 12:19:25 | Batch 926/1018 | Processed 3704/4072 samples | Loss: 0.06498 | Acc: 98.27% | Dice: 0.9605 | IoU: 0.9277 | Prec: 0.9490 | Rec: 0.9695
+
+27-03-2026 12:22:00 | Batch 951/1018 | Processed 3804/4072 samples | Loss: 0.06394 | Acc: 98.29% | Dice: 0.9610 | IoU: 0.9285 | Prec: 0.9498 | Rec: 0.9698
+
+27-03-2026 12:24:44 | Batch 976/1018 | Processed 3904/4072 samples | Loss: 0.06305 | Acc: 98.31% | Dice: 0.9615 | IoU: 0.9293 | Prec: 0.9505 | Rec: 0.9701
+
+27-03-2026 12:27:49 | Batch 1001/1018 | Processed 4004/4072 samples | Loss: 0.06215 | Acc: 98.33% | Dice: 0.9619 | IoU: 0.9300 | Prec: 0.9511 | Rec: 0.9704
+
+
+
+
+Overall Training Metrics: 
+Train loss: 0.06147 | Train accuracy: 98.3449% | Train Dice Score: 0.9623 | Train IoU Score: 0.9307 | Train Precision: 0.9517 | Train Recall: 0.9706
+
+27-03-2026 12:30:15 | Batch 1/127 | Processed 4/508 samples | Loss: 0.01887 | Acc: 99.43% | IoU: 0.9722 | Prec: 0.9926 | Rec: 0.9790
+
+27-03-2026 12:31:25 | Batch 26/127 | Processed 104/508 samples | Loss: 0.02295 | Acc: 99.28% | IoU: 0.9670 | Prec: 0.9868 | Rec: 0.9795
+
+27-03-2026 12:32:33 | Batch 51/127 | Processed 204/508 samples | Loss: 0.02389 | Acc: 99.25% | IoU: 0.9656 | Prec: 0.9867 | Rec: 0.9781
+
+27-03-2026 12:33:45 | Batch 76/127 | Processed 304/508 samples | Loss: 0.02398 | Acc: 99.25% | IoU: 0.9655 | Prec: 0.9863 | Rec: 0.9784
+
+27-03-2026 12:34:43 | Batch 101/127 | Processed 404/508 samples | Loss: 0.02422 | Acc: 99.24% | IoU: 0.9653 | Prec: 0.9858 | Rec: 0.9786
+
+27-03-2026 12:35:39 | Batch 126/127 | Processed 504/508 samples | Loss: 0.02394 | Acc: 99.25% | IoU: 0.9656 | Prec: 0.9857 | Rec: 0.9789
+
+
+
+
+Overall Test Metrics: 
+Test loss: 0.02393 | Test accuracy: 99.25% | Test IoU score: 0.9656 | Test Precision: 0.9857 | Test Recall: 0.9789
+
+===== Epoch 2 =====
+Training Log Metrics:
+27-03-2026 12:35:49 | Batch 1/1018 | Processed 4/4072 samples | Loss: 0.02576 | Acc: 99.12% | Dice: 0.9805 | IoU: 0.9618 | Prec: 0.9821 | Rec: 0.9766
+
+27-03-2026 12:38:22 | Batch 26/1018 | Processed 104/4072 samples | Loss: 0.01967 | Acc: 99.34% | Dice: 0.9845 | IoU: 0.9696 | Prec: 0.9846 | Rec: 0.9845
+
+27-03-2026 12:40:57 | Batch 51/1018 | Processed 204/4072 samples | Loss: 0.01930 | Acc: 99.36% | Dice: 0.9847 | IoU: 0.9698 | Prec: 0.9851 | Rec: 0.9843
+
+27-03-2026 12:44:06 | Batch 76/1018 | Processed 304/4072 samples | Loss: 0.01963 | Acc: 99.35% | Dice: 0.9844 | IoU: 0.9693 | Prec: 0.9840 | Rec: 0.9850
+
+27-03-2026 12:47:03 | Batch 101/1018 | Processed 404/4072 samples | Loss: 0.01868 | Acc: 99.38% | Dice: 0.9851 | IoU: 0.9707 | Prec: 0.9847 | Rec: 0.9857
+
+27-03-2026 12:50:04 | Batch 126/1018 | Processed 504/4072 samples | Loss: 0.01828 | Acc: 99.39% | Dice: 0.9854 | IoU: 0.9713 | Prec: 0.9850 | Rec: 0.9860
+
+27-03-2026 12:52:38 | Batch 151/1018 | Processed 604/4072 samples | Loss: 0.01825 | Acc: 99.39% | Dice: 0.9855 | IoU: 0.9715 | Prec: 0.9850 | Rec: 0.9861
+
+27-03-2026 12:55:41 | Batch 176/1018 | Processed 704/4072 samples | Loss: 0.01800 | Acc: 99.40% | Dice: 0.9857 | IoU: 0.9718 | Prec: 0.9852 | Rec: 0.9863
+
+27-03-2026 12:59:01 | Batch 201/1018 | Processed 804/4072 samples | Loss: 0.01781 | Acc: 99.41% | Dice: 0.9859 | IoU: 0.9722 | Prec: 0.9852 | Rec: 0.9866
+
+27-03-2026 13:01:50 | Batch 226/1018 | Processed 904/4072 samples | Loss: 0.01742 | Acc: 99.42% | Dice: 0.9862 | IoU: 0.9729 | Prec: 0.9856 | Rec: 0.9869
+
+27-03-2026 13:04:24 | Batch 251/1018 | Processed 1004/4072 samples | Loss: 0.01716 | Acc: 99.43% | Dice: 0.9864 | IoU: 0.9732 | Prec: 0.9858 | Rec: 0.9871
+
+27-03-2026 13:06:56 | Batch 276/1018 | Processed 1104/4072 samples | Loss: 0.01693 | Acc: 99.44% | Dice: 0.9866 | IoU: 0.9736 | Prec: 0.9859 | Rec: 0.9873
+
+27-03-2026 13:09:35 | Batch 301/1018 | Processed 1204/4072 samples | Loss: 0.01676 | Acc: 99.44% | Dice: 0.9867 | IoU: 0.9738 | Prec: 0.9861 | Rec: 0.9874
+
+27-03-2026 13:12:31 | Batch 326/1018 | Processed 1304/4072 samples | Loss: 0.01654 | Acc: 99.45% | Dice: 0.9869 | IoU: 0.9742 | Prec: 0.9863 | Rec: 0.9876
+
+27-03-2026 13:15:35 | Batch 351/1018 | Processed 1404/4072 samples | Loss: 0.01631 | Acc: 99.46% | Dice: 0.9871 | IoU: 0.9745 | Prec: 0.9865 | Rec: 0.9878
+
+27-03-2026 13:18:20 | Batch 376/1018 | Processed 1504/4072 samples | Loss: 0.01616 | Acc: 99.46% | Dice: 0.9872 | IoU: 0.9748 | Prec: 0.9866 | Rec: 0.9878
+
+27-03-2026 13:21:31 | Batch 401/1018 | Processed 1604/4072 samples | Loss: 0.01601 | Acc: 99.46% | Dice: 0.9873 | IoU: 0.9750 | Prec: 0.9867 | Rec: 0.9880
+
+27-03-2026 13:24:13 | Batch 426/1018 | Processed 1704/4072 samples | Loss: 0.01601 | Acc: 99.46% | Dice: 0.9873 | IoU: 0.9750 | Prec: 0.9867 | Rec: 0.9880
+
+27-03-2026 13:26:49 | Batch 451/1018 | Processed 1804/4072 samples | Loss: 0.01603 | Acc: 99.46% | Dice: 0.9873 | IoU: 0.9750 | Prec: 0.9867 | Rec: 0.9880
+
+27-03-2026 13:29:23 | Batch 476/1018 | Processed 1904/4072 samples | Loss: 0.01596 | Acc: 99.47% | Dice: 0.9874 | IoU: 0.9751 | Prec: 0.9867 | Rec: 0.9880
+
+27-03-2026 13:31:58 | Batch 501/1018 | Processed 2004/4072 samples | Loss: 0.01590 | Acc: 99.47% | Dice: 0.9874 | IoU: 0.9752 | Prec: 0.9868 | Rec: 0.9880
+
+27-03-2026 13:34:34 | Batch 526/1018 | Processed 2104/4072 samples | Loss: 0.01576 | Acc: 99.47% | Dice: 0.9875 | IoU: 0.9754 | Prec: 0.9869 | Rec: 0.9881
+
+27-03-2026 13:37:07 | Batch 551/1018 | Processed 2204/4072 samples | Loss: 0.01567 | Acc: 99.48% | Dice: 0.9876 | IoU: 0.9755 | Prec: 0.9870 | Rec: 0.9882
+
+27-03-2026 13:39:37 | Batch 576/1018 | Processed 2304/4072 samples | Loss: 0.01555 | Acc: 99.48% | Dice: 0.9877 | IoU: 0.9757 | Prec: 0.9871 | Rec: 0.9883
+
+27-03-2026 13:42:09 | Batch 601/1018 | Processed 2404/4072 samples | Loss: 0.01544 | Acc: 99.48% | Dice: 0.9877 | IoU: 0.9758 | Prec: 0.9872 | Rec: 0.9883
+
+27-03-2026 13:44:38 | Batch 626/1018 | Processed 2504/4072 samples | Loss: 0.01534 | Acc: 99.49% | Dice: 0.9878 | IoU: 0.9759 | Prec: 0.9873 | Rec: 0.9884
+
+27-03-2026 13:47:08 | Batch 651/1018 | Processed 2604/4072 samples | Loss: 0.01522 | Acc: 99.49% | Dice: 0.9879 | IoU: 0.9761 | Prec: 0.9873 | Rec: 0.9885
+
+27-03-2026 13:49:39 | Batch 676/1018 | Processed 2704/4072 samples | Loss: 0.01514 | Acc: 99.49% | Dice: 0.9880 | IoU: 0.9763 | Prec: 0.9874 | Rec: 0.9886
+
+27-03-2026 13:52:09 | Batch 701/1018 | Processed 2804/4072 samples | Loss: 0.01509 | Acc: 99.50% | Dice: 0.9880 | IoU: 0.9763 | Prec: 0.9875 | Rec: 0.9886
+
+27-03-2026 13:54:37 | Batch 726/1018 | Processed 2904/4072 samples | Loss: 0.01507 | Acc: 99.50% | Dice: 0.9880 | IoU: 0.9764 | Prec: 0.9875 | Rec: 0.9886
+
+27-03-2026 13:57:05 | Batch 751/1018 | Processed 3004/4072 samples | Loss: 0.01497 | Acc: 99.50% | Dice: 0.9881 | IoU: 0.9765 | Prec: 0.9876 | Rec: 0.9886
+
+27-03-2026 13:59:33 | Batch 776/1018 | Processed 3104/4072 samples | Loss: 0.01493 | Acc: 99.50% | Dice: 0.9881 | IoU: 0.9766 | Prec: 0.9876 | Rec: 0.9887
+
+27-03-2026 14:02:02 | Batch 801/1018 | Processed 3204/4072 samples | Loss: 0.01490 | Acc: 99.50% | Dice: 0.9882 | IoU: 0.9767 | Prec: 0.9876 | Rec: 0.9887
+
+27-03-2026 14:04:30 | Batch 826/1018 | Processed 3304/4072 samples | Loss: 0.01486 | Acc: 99.50% | Dice: 0.9882 | IoU: 0.9767 | Prec: 0.9877 | Rec: 0.9888
+
+27-03-2026 14:06:59 | Batch 851/1018 | Processed 3404/4072 samples | Loss: 0.01476 | Acc: 99.51% | Dice: 0.9883 | IoU: 0.9768 | Prec: 0.9877 | Rec: 0.9888
+
+27-03-2026 14:09:27 | Batch 876/1018 | Processed 3504/4072 samples | Loss: 0.01465 | Acc: 99.51% | Dice: 0.9883 | IoU: 0.9770 | Prec: 0.9878 | Rec: 0.9889
+
+27-03-2026 14:11:56 | Batch 901/1018 | Processed 3604/4072 samples | Loss: 0.01459 | Acc: 99.51% | Dice: 0.9884 | IoU: 0.9771 | Prec: 0.9879 | Rec: 0.9890
+
+27-03-2026 14:14:24 | Batch 926/1018 | Processed 3704/4072 samples | Loss: 0.01451 | Acc: 99.51% | Dice: 0.9885 | IoU: 0.9772 | Prec: 0.9879 | Rec: 0.9890
+
+27-03-2026 14:16:52 | Batch 951/1018 | Processed 3804/4072 samples | Loss: 0.01445 | Acc: 99.52% | Dice: 0.9885 | IoU: 0.9773 | Prec: 0.9880 | Rec: 0.9890
+
+27-03-2026 14:19:21 | Batch 976/1018 | Processed 3904/4072 samples | Loss: 0.01437 | Acc: 99.52% | Dice: 0.9886 | IoU: 0.9774 | Prec: 0.9881 | Rec: 0.9891
+
+27-03-2026 14:21:51 | Batch 1001/1018 | Processed 4004/4072 samples | Loss: 0.01428 | Acc: 99.52% | Dice: 0.9886 | IoU: 0.9776 | Prec: 0.9881 | Rec: 0.9892
+
+
+
+
+Overall Training Metrics: 
+Train loss: 0.01423 | Train accuracy: 99.5232% | Train Dice Score: 0.9887 | Train IoU Score: 0.9776 | Train Precision: 0.9881 | Train Recall: 0.9892
+
+27-03-2026 14:23:36 | Batch 1/127 | Processed 4/508 samples | Loss: 0.01159 | Acc: 99.64% | IoU: 0.9830 | Prec: 0.9918 | Rec: 0.9904
+
+27-03-2026 14:24:31 | Batch 26/127 | Processed 104/508 samples | Loss: 0.01725 | Acc: 99.47% | IoU: 0.9759 | Prec: 0.9885 | Rec: 0.9870
+
+27-03-2026 14:25:27 | Batch 51/127 | Processed 204/508 samples | Loss: 0.01753 | Acc: 99.47% | IoU: 0.9754 | Prec: 0.9886 | Rec: 0.9865
+
+27-03-2026 14:26:22 | Batch 76/127 | Processed 304/508 samples | Loss: 0.01701 | Acc: 99.48% | IoU: 0.9761 | Prec: 0.9885 | Rec: 0.9872
+
+27-03-2026 14:27:18 | Batch 101/127 | Processed 404/508 samples | Loss: 0.01667 | Acc: 99.49% | IoU: 0.9765 | Prec: 0.9881 | Rec: 0.9880
+
+27-03-2026 14:28:14 | Batch 126/127 | Processed 504/508 samples | Loss: 0.01600 | Acc: 99.51% | IoU: 0.9772 | Prec: 0.9881 | Rec: 0.9887
+
+
+
+
+Overall Test Metrics: 
+Test loss: 0.01601 | Test accuracy: 99.51% | Test IoU score: 0.9772 | Test Precision: 0.9882 | Test Recall: 0.9887
+
+===== Epoch 3 =====
+Training Log Metrics:
+27-03-2026 14:28:24 | Batch 1/1018 | Processed 4/4072 samples | Loss: 0.01384 | Acc: 99.49% | Dice: 0.9898 | IoU: 0.9799 | Prec: 0.9943 | Rec: 0.9850
+
+27-03-2026 14:30:53 | Batch 26/1018 | Processed 104/4072 samples | Loss: 0.01250 | Acc: 99.57% | Dice: 0.9899 | IoU: 0.9800 | Prec: 0.9890 | Rec: 0.9905
+
+27-03-2026 14:33:22 | Batch 51/1018 | Processed 204/4072 samples | Loss: 0.01222 | Acc: 99.59% | Dice: 0.9901 | IoU: 0.9803 | Prec: 0.9897 | Rec: 0.9903
+
+27-03-2026 14:35:50 | Batch 76/1018 | Processed 304/4072 samples | Loss: 0.01164 | Acc: 99.60% | Dice: 0.9906 | IoU: 0.9815 | Prec: 0.9902 | Rec: 0.9909
+
+27-03-2026 14:38:19 | Batch 101/1018 | Processed 404/4072 samples | Loss: 0.01156 | Acc: 99.61% | Dice: 0.9907 | IoU: 0.9816 | Prec: 0.9904 | Rec: 0.9910
+
+27-03-2026 14:40:48 | Batch 126/1018 | Processed 504/4072 samples | Loss: 0.01174 | Acc: 99.60% | Dice: 0.9906 | IoU: 0.9813 | Prec: 0.9902 | Rec: 0.9909
+
+27-03-2026 14:43:17 | Batch 151/1018 | Processed 604/4072 samples | Loss: 0.01162 | Acc: 99.60% | Dice: 0.9907 | IoU: 0.9815 | Prec: 0.9902 | Rec: 0.9910
+
+27-03-2026 14:45:46 | Batch 176/1018 | Processed 704/4072 samples | Loss: 0.01152 | Acc: 99.61% | Dice: 0.9907 | IoU: 0.9816 | Prec: 0.9903 | Rec: 0.9911
+
+27-03-2026 14:48:16 | Batch 201/1018 | Processed 804/4072 samples | Loss: 0.01138 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9818 | Prec: 0.9904 | Rec: 0.9912
+
+27-03-2026 14:50:47 | Batch 226/1018 | Processed 904/4072 samples | Loss: 0.01138 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9817 | Prec: 0.9904 | Rec: 0.9911
+
+27-03-2026 14:53:18 | Batch 251/1018 | Processed 1004/4072 samples | Loss: 0.01132 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9819 | Prec: 0.9905 | Rec: 0.9912
+
+27-03-2026 14:55:49 | Batch 276/1018 | Processed 1104/4072 samples | Loss: 0.01126 | Acc: 99.62% | Dice: 0.9909 | IoU: 0.9819 | Prec: 0.9905 | Rec: 0.9912
+
+27-03-2026 14:58:18 | Batch 301/1018 | Processed 1204/4072 samples | Loss: 0.01122 | Acc: 99.62% | Dice: 0.9909 | IoU: 0.9821 | Prec: 0.9905 | Rec: 0.9913
+
+27-03-2026 15:00:48 | Batch 326/1018 | Processed 1304/4072 samples | Loss: 0.01113 | Acc: 99.62% | Dice: 0.9910 | IoU: 0.9822 | Prec: 0.9906 | Rec: 0.9914
+
+27-03-2026 15:03:17 | Batch 351/1018 | Processed 1404/4072 samples | Loss: 0.01105 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9823 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:05:47 | Batch 376/1018 | Processed 1504/4072 samples | Loss: 0.01101 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:08:17 | Batch 401/1018 | Processed 1604/4072 samples | Loss: 0.01100 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9908 | Rec: 0.9915
+
+27-03-2026 15:10:46 | Batch 426/1018 | Processed 1704/4072 samples | Loss: 0.01105 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:13:15 | Batch 451/1018 | Processed 1804/4072 samples | Loss: 0.01099 | Acc: 99.62% | Dice: 0.9912 | IoU: 0.9825 | Prec: 0.9908 | Rec: 0.9915
+
+27-03-2026 15:15:44 | Batch 476/1018 | Processed 1904/4072 samples | Loss: 0.01096 | Acc: 99.63% | Dice: 0.9912 | IoU: 0.9825 | Prec: 0.9908 | Rec: 0.9915
+
+27-03-2026 15:18:13 | Batch 501/1018 | Processed 2004/4072 samples | Loss: 0.01112 | Acc: 99.62% | Dice: 0.9910 | IoU: 0.9823 | Prec: 0.9907 | Rec: 0.9914
+
+27-03-2026 15:20:42 | Batch 526/1018 | Processed 2104/4072 samples | Loss: 0.01106 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:23:11 | Batch 551/1018 | Processed 2204/4072 samples | Loss: 0.01103 | Acc: 99.63% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:25:40 | Batch 576/1018 | Processed 2304/4072 samples | Loss: 0.01103 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:28:09 | Batch 601/1018 | Processed 2404/4072 samples | Loss: 0.01103 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9907 | Rec: 0.9915
+
+27-03-2026 15:30:40 | Batch 626/1018 | Processed 2504/4072 samples | Loss: 0.01100 | Acc: 99.63% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9908 | Rec: 0.9915
+
+27-03-2026 15:33:10 | Batch 651/1018 | Processed 2604/4072 samples | Loss: 0.01113 | Acc: 99.62% | Dice: 0.9910 | IoU: 0.9822 | Prec: 0.9907 | Rec: 0.9914
+
+27-03-2026 15:35:39 | Batch 676/1018 | Processed 2704/4072 samples | Loss: 0.01141 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9818 | Prec: 0.9904 | Rec: 0.9912
+
+27-03-2026 15:38:09 | Batch 701/1018 | Processed 2804/4072 samples | Loss: 0.01169 | Acc: 99.60% | Dice: 0.9906 | IoU: 0.9814 | Prec: 0.9902 | Rec: 0.9910
+
+27-03-2026 15:40:39 | Batch 726/1018 | Processed 2904/4072 samples | Loss: 0.01207 | Acc: 99.59% | Dice: 0.9903 | IoU: 0.9809 | Prec: 0.9899 | Rec: 0.9907
+
+27-03-2026 15:43:10 | Batch 751/1018 | Processed 3004/4072 samples | Loss: 0.01218 | Acc: 99.59% | Dice: 0.9902 | IoU: 0.9807 | Prec: 0.9898 | Rec: 0.9906
+
+27-03-2026 15:45:41 | Batch 776/1018 | Processed 3104/4072 samples | Loss: 0.01224 | Acc: 99.58% | Dice: 0.9902 | IoU: 0.9806 | Prec: 0.9897 | Rec: 0.9906
+
+27-03-2026 15:48:17 | Batch 801/1018 | Processed 3204/4072 samples | Loss: 0.01226 | Acc: 99.58% | Dice: 0.9901 | IoU: 0.9805 | Prec: 0.9897 | Rec: 0.9906
+
+27-03-2026 15:50:51 | Batch 826/1018 | Processed 3304/4072 samples | Loss: 0.01228 | Acc: 99.58% | Dice: 0.9901 | IoU: 0.9805 | Prec: 0.9897 | Rec: 0.9905
+
+27-03-2026 15:53:26 | Batch 851/1018 | Processed 3404/4072 samples | Loss: 0.01224 | Acc: 99.58% | Dice: 0.9901 | IoU: 0.9805 | Prec: 0.9897 | Rec: 0.9905
+
+27-03-2026 15:55:59 | Batch 876/1018 | Processed 3504/4072 samples | Loss: 0.01221 | Acc: 99.59% | Dice: 0.9902 | IoU: 0.9806 | Prec: 0.9898 | Rec: 0.9906
+
+27-03-2026 15:59:00 | Batch 901/1018 | Processed 3604/4072 samples | Loss: 0.01234 | Acc: 99.58% | Dice: 0.9901 | IoU: 0.9804 | Prec: 0.9897 | Rec: 0.9905
+
+27-03-2026 16:02:24 | Batch 926/1018 | Processed 3704/4072 samples | Loss: 0.01281 | Acc: 99.57% | Dice: 0.9897 | IoU: 0.9797 | Prec: 0.9893 | Rec: 0.9901
+
+27-03-2026 16:05:50 | Batch 951/1018 | Processed 3804/4072 samples | Loss: 0.01296 | Acc: 99.56% | Dice: 0.9896 | IoU: 0.9794 | Prec: 0.9892 | Rec: 0.9899
+
+27-03-2026 16:08:43 | Batch 976/1018 | Processed 3904/4072 samples | Loss: 0.01298 | Acc: 99.56% | Dice: 0.9895 | IoU: 0.9794 | Prec: 0.9892 | Rec: 0.9899
+
+27-03-2026 16:11:08 | Batch 1001/1018 | Processed 4004/4072 samples | Loss: 0.01299 | Acc: 99.56% | Dice: 0.9895 | IoU: 0.9794 | Prec: 0.9892 | Rec: 0.9899
+
+
+
+
+Overall Training Metrics: 
+Train loss: 0.01297 | Train accuracy: 99.5604% | Train Dice Score: 0.9895 | Train IoU Score: 0.9794 | Train Precision: 0.9892 | Train Recall: 0.9899
+
+27-03-2026 16:12:57 | Batch 1/127 | Processed 4/508 samples | Loss: 0.00883 | Acc: 99.71% | IoU: 0.9858 | Prec: 0.9951 | Rec: 0.9905
+
+27-03-2026 16:13:54 | Batch 26/127 | Processed 104/508 samples | Loss: 0.01109 | Acc: 99.62% | IoU: 0.9830 | Prec: 0.9913 | Rec: 0.9912
+
+27-03-2026 16:14:49 | Batch 51/127 | Processed 204/508 samples | Loss: 0.01138 | Acc: 99.61% | IoU: 0.9822 | Prec: 0.9910 | Rec: 0.9909
+
+27-03-2026 16:15:45 | Batch 76/127 | Processed 304/508 samples | Loss: 0.01171 | Acc: 99.60% | IoU: 0.9817 | Prec: 0.9906 | Rec: 0.9907
+
+27-03-2026 16:16:41 | Batch 101/127 | Processed 404/508 samples | Loss: 0.01271 | Acc: 99.57% | IoU: 0.9805 | Prec: 0.9894 | Rec: 0.9904
+
+27-03-2026 16:17:35 | Batch 126/127 | Processed 504/508 samples | Loss: 0.01246 | Acc: 99.57% | IoU: 0.9807 | Prec: 0.9895 | Rec: 0.9906
+
+
+
+
+Overall Test Metrics: 
+Test loss: 0.01247 | Test accuracy: 99.57% | Test IoU score: 0.9807 | Test Precision: 0.9895 | Test Recall: 0.9906
+
+===== Epoch 4 =====
+Training Log Metrics:
+27-03-2026 16:17:46 | Batch 1/1018 | Processed 4/4072 samples | Loss: 0.01072 | Acc: 99.63% | Dice: 0.9909 | IoU: 0.9820 | Prec: 0.9880 | Rec: 0.9936
+
+27-03-2026 16:20:14 | Batch 26/1018 | Processed 104/4072 samples | Loss: 0.01071 | Acc: 99.63% | Dice: 0.9913 | IoU: 0.9828 | Prec: 0.9908 | Rec: 0.9919
+
+27-03-2026 16:22:44 | Batch 51/1018 | Processed 204/4072 samples | Loss: 0.01051 | Acc: 99.65% | Dice: 0.9914 | IoU: 0.9830 | Prec: 0.9910 | Rec: 0.9920
+
+27-03-2026 16:25:14 | Batch 76/1018 | Processed 304/4072 samples | Loss: 0.01133 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9817 | Prec: 0.9902 | Rec: 0.9913
+
+27-03-2026 16:27:44 | Batch 101/1018 | Processed 404/4072 samples | Loss: 0.01123 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9818 | Prec: 0.9902 | Rec: 0.9913
+
+27-03-2026 16:30:15 | Batch 126/1018 | Processed 504/4072 samples | Loss: 0.01101 | Acc: 99.62% | Dice: 0.9910 | IoU: 0.9822 | Prec: 0.9904 | Rec: 0.9915
+
+27-03-2026 16:32:45 | Batch 151/1018 | Processed 604/4072 samples | Loss: 0.01143 | Acc: 99.61% | Dice: 0.9907 | IoU: 0.9816 | Prec: 0.9902 | Rec: 0.9910
+
+27-03-2026 16:35:15 | Batch 176/1018 | Processed 704/4072 samples | Loss: 0.01194 | Acc: 99.59% | Dice: 0.9903 | IoU: 0.9809 | Prec: 0.9897 | Rec: 0.9907
+
+27-03-2026 16:37:44 | Batch 201/1018 | Processed 804/4072 samples | Loss: 0.01227 | Acc: 99.58% | Dice: 0.9901 | IoU: 0.9804 | Prec: 0.9896 | Rec: 0.9904
+
+27-03-2026 16:40:14 | Batch 226/1018 | Processed 904/4072 samples | Loss: 0.01279 | Acc: 99.57% | Dice: 0.9896 | IoU: 0.9794 | Prec: 0.9893 | Rec: 0.9899
+
+27-03-2026 16:42:43 | Batch 251/1018 | Processed 1004/4072 samples | Loss: 0.01549 | Acc: 99.48% | Dice: 0.9877 | IoU: 0.9759 | Prec: 0.9871 | Rec: 0.9879
+
+27-03-2026 16:45:13 | Batch 276/1018 | Processed 1104/4072 samples | Loss: 0.01584 | Acc: 99.47% | Dice: 0.9873 | IoU: 0.9753 | Prec: 0.9870 | Rec: 0.9875
+
+27-03-2026 16:47:42 | Batch 301/1018 | Processed 1204/4072 samples | Loss: 0.01581 | Acc: 99.47% | Dice: 0.9873 | IoU: 0.9752 | Prec: 0.9869 | Rec: 0.9875
+
+27-03-2026 16:50:14 | Batch 326/1018 | Processed 1304/4072 samples | Loss: 0.01628 | Acc: 99.46% | Dice: 0.9871 | IoU: 0.9749 | Prec: 0.9868 | Rec: 0.9872
+
+27-03-2026 16:52:45 | Batch 351/1018 | Processed 1404/4072 samples | Loss: 0.01639 | Acc: 99.45% | Dice: 0.9870 | IoU: 0.9747 | Prec: 0.9866 | Rec: 0.9872
+
+27-03-2026 16:55:16 | Batch 376/1018 | Processed 1504/4072 samples | Loss: 0.01631 | Acc: 99.45% | Dice: 0.9871 | IoU: 0.9748 | Prec: 0.9867 | Rec: 0.9873
+
+27-03-2026 16:57:48 | Batch 401/1018 | Processed 1604/4072 samples | Loss: 0.01611 | Acc: 99.46% | Dice: 0.9873 | IoU: 0.9751 | Prec: 0.9868 | Rec: 0.9874
+
+27-03-2026 17:00:18 | Batch 426/1018 | Processed 1704/4072 samples | Loss: 0.01589 | Acc: 99.46% | Dice: 0.9874 | IoU: 0.9754 | Prec: 0.9870 | Rec: 0.9876
+
+27-03-2026 17:03:12 | Batch 451/1018 | Processed 1804/4072 samples | Loss: 0.01562 | Acc: 99.47% | Dice: 0.9876 | IoU: 0.9758 | Prec: 0.9871 | Rec: 0.9878
+
+27-03-2026 17:06:36 | Batch 476/1018 | Processed 1904/4072 samples | Loss: 0.01540 | Acc: 99.48% | Dice: 0.9878 | IoU: 0.9760 | Prec: 0.9873 | Rec: 0.9880
+
+27-03-2026 17:09:58 | Batch 501/1018 | Processed 2004/4072 samples | Loss: 0.01519 | Acc: 99.49% | Dice: 0.9879 | IoU: 0.9763 | Prec: 0.9875 | Rec: 0.9881
+
+27-03-2026 17:13:19 | Batch 526/1018 | Processed 2104/4072 samples | Loss: 0.01499 | Acc: 99.49% | Dice: 0.9881 | IoU: 0.9766 | Prec: 0.9876 | Rec: 0.9883
+
+27-03-2026 17:16:41 | Batch 551/1018 | Processed 2204/4072 samples | Loss: 0.01479 | Acc: 99.50% | Dice: 0.9882 | IoU: 0.9769 | Prec: 0.9878 | Rec: 0.9884
+
+27-03-2026 17:20:02 | Batch 576/1018 | Processed 2304/4072 samples | Loss: 0.01459 | Acc: 99.51% | Dice: 0.9883 | IoU: 0.9771 | Prec: 0.9879 | Rec: 0.9886
+
+27-03-2026 17:23:24 | Batch 601/1018 | Processed 2404/4072 samples | Loss: 0.01441 | Acc: 99.51% | Dice: 0.9885 | IoU: 0.9774 | Prec: 0.9881 | Rec: 0.9887
+
+27-03-2026 17:26:47 | Batch 626/1018 | Processed 2504/4072 samples | Loss: 0.01425 | Acc: 99.52% | Dice: 0.9886 | IoU: 0.9776 | Prec: 0.9882 | Rec: 0.9888
+
+27-03-2026 17:30:07 | Batch 651/1018 | Processed 2604/4072 samples | Loss: 0.01407 | Acc: 99.52% | Dice: 0.9887 | IoU: 0.9779 | Prec: 0.9883 | Rec: 0.9890
+
+27-03-2026 17:33:30 | Batch 676/1018 | Processed 2704/4072 samples | Loss: 0.01390 | Acc: 99.53% | Dice: 0.9889 | IoU: 0.9782 | Prec: 0.9885 | Rec: 0.9891
+
+27-03-2026 17:36:48 | Batch 701/1018 | Processed 2804/4072 samples | Loss: 0.01376 | Acc: 99.53% | Dice: 0.9890 | IoU: 0.9784 | Prec: 0.9886 | Rec: 0.9893
+
+27-03-2026 21:07:56 | Batch 726/1018 | Processed 2904/4072 samples | Loss: 0.01362 | Acc: 99.54% | Dice: 0.9891 | IoU: 0.9786 | Prec: 0.9887 | Rec: 0.9894
+
+27-03-2026 21:11:40 | Batch 751/1018 | Processed 3004/4072 samples | Loss: 0.01347 | Acc: 99.54% | Dice: 0.9892 | IoU: 0.9788 | Prec: 0.9888 | Rec: 0.9895
+
+27-03-2026 21:15:25 | Batch 776/1018 | Processed 3104/4072 samples | Loss: 0.01332 | Acc: 99.55% | Dice: 0.9893 | IoU: 0.9790 | Prec: 0.9889 | Rec: 0.9896
+
+27-03-2026 21:18:31 | Batch 801/1018 | Processed 3204/4072 samples | Loss: 0.01320 | Acc: 99.55% | Dice: 0.9894 | IoU: 0.9792 | Prec: 0.9890 | Rec: 0.9897
+
+27-03-2026 21:22:06 | Batch 826/1018 | Processed 3304/4072 samples | Loss: 0.01306 | Acc: 99.56% | Dice: 0.9895 | IoU: 0.9794 | Prec: 0.9891 | Rec: 0.9898
+
+27-03-2026 21:24:58 | Batch 851/1018 | Processed 3404/4072 samples | Loss: 0.01296 | Acc: 99.56% | Dice: 0.9896 | IoU: 0.9796 | Prec: 0.9892 | Rec: 0.9899
+
+27-03-2026 21:27:49 | Batch 876/1018 | Processed 3504/4072 samples | Loss: 0.01285 | Acc: 99.56% | Dice: 0.9897 | IoU: 0.9797 | Prec: 0.9893 | Rec: 0.9900
+
+27-03-2026 21:30:44 | Batch 901/1018 | Processed 3604/4072 samples | Loss: 0.01277 | Acc: 99.57% | Dice: 0.9897 | IoU: 0.9798 | Prec: 0.9893 | Rec: 0.9900
+
+27-03-2026 21:33:40 | Batch 926/1018 | Processed 3704/4072 samples | Loss: 0.01271 | Acc: 99.57% | Dice: 0.9898 | IoU: 0.9799 | Prec: 0.9894 | Rec: 0.9901
+
+27-03-2026 21:36:39 | Batch 951/1018 | Processed 3804/4072 samples | Loss: 0.01263 | Acc: 99.57% | Dice: 0.9899 | IoU: 0.9800 | Prec: 0.9895 | Rec: 0.9901
+
+27-03-2026 21:39:57 | Batch 976/1018 | Processed 3904/4072 samples | Loss: 0.01259 | Acc: 99.57% | Dice: 0.9899 | IoU: 0.9801 | Prec: 0.9895 | Rec: 0.9902
+
+27-03-2026 21:43:19 | Batch 1001/1018 | Processed 4004/4072 samples | Loss: 0.01254 | Acc: 99.57% | Dice: 0.9899 | IoU: 0.9802 | Prec: 0.9895 | Rec: 0.9902
+
+
+
+
+Overall Training Metrics: 
+Train loss: 0.01250 | Train accuracy: 99.5751% | Train Dice Score: 0.9900 | Train IoU Score: 0.9802 | Train Precision: 0.9896 | Train Recall: 0.9902
+
+27-03-2026 21:45:41 | Batch 1/127 | Processed 4/508 samples | Loss: 0.00896 | Acc: 99.70% | IoU: 0.9851 | Prec: 0.9921 | Rec: 0.9930
+
+27-03-2026 21:46:42 | Batch 26/127 | Processed 104/508 samples | Loss: 0.01010 | Acc: 99.65% | IoU: 0.9840 | Prec: 0.9882 | Rec: 0.9956
+
+27-03-2026 21:47:57 | Batch 51/127 | Processed 204/508 samples | Loss: 0.01011 | Acc: 99.65% | IoU: 0.9839 | Prec: 0.9884 | Rec: 0.9953
+
+27-03-2026 21:49:13 | Batch 76/127 | Processed 304/508 samples | Loss: 0.01034 | Acc: 99.65% | IoU: 0.9836 | Prec: 0.9882 | Rec: 0.9952
+
+27-03-2026 21:50:17 | Batch 101/127 | Processed 404/508 samples | Loss: 0.01075 | Acc: 99.63% | IoU: 0.9832 | Prec: 0.9877 | Rec: 0.9952
+
+27-03-2026 21:51:37 | Batch 126/127 | Processed 504/508 samples | Loss: 0.01071 | Acc: 99.63% | IoU: 0.9831 | Prec: 0.9877 | Rec: 0.9952
+
+
+
+
+Overall Test Metrics: 
+Test loss: 0.01072 | Test accuracy: 99.63% | Test IoU score: 0.9831 | Test Precision: 0.9877 | Test Recall: 0.9952
+
+===== Epoch 5 =====
+Training Log Metrics:
+27-03-2026 21:51:49 | Batch 1/1018 | Processed 4/4072 samples | Loss: 0.00890 | Acc: 99.70% | Dice: 0.9924 | IoU: 0.9850 | Prec: 0.9908 | Rec: 0.9942
+
+27-03-2026 21:55:32 | Batch 26/1018 | Processed 104/4072 samples | Loss: 0.00966 | Acc: 99.68% | Dice: 0.9921 | IoU: 0.9844 | Prec: 0.9917 | Rec: 0.9926
+
+27-03-2026 21:58:54 | Batch 51/1018 | Processed 204/4072 samples | Loss: 0.00938 | Acc: 99.68% | Dice: 0.9924 | IoU: 0.9849 | Prec: 0.9921 | Rec: 0.9926
+
+27-03-2026 22:01:59 | Batch 76/1018 | Processed 304/4072 samples | Loss: 0.00930 | Acc: 99.68% | Dice: 0.9925 | IoU: 0.9851 | Prec: 0.9922 | Rec: 0.9927
+
+27-03-2026 22:05:40 | Batch 101/1018 | Processed 404/4072 samples | Loss: 0.00961 | Acc: 99.67% | Dice: 0.9922 | IoU: 0.9845 | Prec: 0.9919 | Rec: 0.9925
+
+27-03-2026 22:09:27 | Batch 126/1018 | Processed 504/4072 samples | Loss: 0.00949 | Acc: 99.68% | Dice: 0.9922 | IoU: 0.9846 | Prec: 0.9919 | Rec: 0.9926
+
+27-03-2026 22:13:13 | Batch 151/1018 | Processed 604/4072 samples | Loss: 0.00946 | Acc: 99.68% | Dice: 0.9922 | IoU: 0.9846 | Prec: 0.9920 | Rec: 0.9926
+
+27-03-2026 22:17:02 | Batch 176/1018 | Processed 704/4072 samples | Loss: 0.00933 | Acc: 99.68% | Dice: 0.9923 | IoU: 0.9848 | Prec: 0.9921 | Rec: 0.9927
+
+27-03-2026 22:20:50 | Batch 201/1018 | Processed 804/4072 samples | Loss: 0.00927 | Acc: 99.68% | Dice: 0.9924 | IoU: 0.9849 | Prec: 0.9921 | Rec: 0.9928
+
+27-03-2026 22:24:34 | Batch 226/1018 | Processed 904/4072 samples | Loss: 0.00924 | Acc: 99.68% | Dice: 0.9924 | IoU: 0.9850 | Prec: 0.9921 | Rec: 0.9928
+
+27-03-2026 22:28:29 | Batch 251/1018 | Processed 1004/4072 samples | Loss: 0.00914 | Acc: 99.69% | Dice: 0.9925 | IoU: 0.9851 | Prec: 0.9922 | Rec: 0.9929
+
+27-03-2026 22:32:26 | Batch 276/1018 | Processed 1104/4072 samples | Loss: 0.00910 | Acc: 99.69% | Dice: 0.9925 | IoU: 0.9852 | Prec: 0.9922 | Rec: 0.9929
+
+27-03-2026 22:36:06 | Batch 301/1018 | Processed 1204/4072 samples | Loss: 0.00911 | Acc: 99.69% | Dice: 0.9925 | IoU: 0.9852 | Prec: 0.9922 | Rec: 0.9929
+
+27-03-2026 22:40:18 | Batch 326/1018 | Processed 1304/4072 samples | Loss: 0.00906 | Acc: 99.69% | Dice: 0.9926 | IoU: 0.9853 | Prec: 0.9923 | Rec: 0.9929
+
+27-03-2026 22:45:38 | Batch 351/1018 | Processed 1404/4072 samples | Loss: 0.00902 | Acc: 99.69% | Dice: 0.9926 | IoU: 0.9853 | Prec: 0.9923 | Rec: 0.9929
+
+27-03-2026 22:49:26 | Batch 376/1018 | Processed 1504/4072 samples | Loss: 0.00896 | Acc: 99.69% | Dice: 0.9926 | IoU: 0.9854 | Prec: 0.9924 | Rec: 0.9930
+
+27-03-2026 22:53:26 | Batch 401/1018 | Processed 1604/4072 samples | Loss: 0.00888 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9855 | Prec: 0.9924 | Rec: 0.9930
+
+27-03-2026 22:57:20 | Batch 426/1018 | Processed 1704/4072 samples | Loss: 0.00890 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9855 | Prec: 0.9924 | Rec: 0.9930
+
+27-03-2026 23:01:13 | Batch 451/1018 | Processed 1804/4072 samples | Loss: 0.00890 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9855 | Prec: 0.9924 | Rec: 0.9930
+
+27-03-2026 23:05:14 | Batch 476/1018 | Processed 1904/4072 samples | Loss: 0.00891 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9855 | Prec: 0.9924 | Rec: 0.9930
+
+27-03-2026 23:08:06 | Batch 501/1018 | Processed 2004/4072 samples | Loss: 0.00886 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:10:51 | Batch 526/1018 | Processed 2104/4072 samples | Loss: 0.00884 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:13:39 | Batch 551/1018 | Processed 2204/4072 samples | Loss: 0.00883 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:16:12 | Batch 576/1018 | Processed 2304/4072 samples | Loss: 0.00883 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:18:51 | Batch 601/1018 | Processed 2404/4072 samples | Loss: 0.00883 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:21:23 | Batch 626/1018 | Processed 2504/4072 samples | Loss: 0.00885 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:23:54 | Batch 651/1018 | Processed 2604/4072 samples | Loss: 0.00883 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:26:26 | Batch 676/1018 | Processed 2704/4072 samples | Loss: 0.00881 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9857 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:28:57 | Batch 701/1018 | Processed 2804/4072 samples | Loss: 0.00882 | Acc: 99.70% | Dice: 0.9928 | IoU: 0.9857 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:31:28 | Batch 726/1018 | Processed 2904/4072 samples | Loss: 0.00884 | Acc: 99.69% | Dice: 0.9927 | IoU: 0.9856 | Prec: 0.9925 | Rec: 0.9930
+
+27-03-2026 23:33:59 | Batch 751/1018 | Processed 3004/4072 samples | Loss: 0.00896 | Acc: 99.69% | Dice: 0.9926 | IoU: 0.9854 | Prec: 0.9924 | Rec: 0.9929
+
+27-03-2026 23:36:31 | Batch 776/1018 | Processed 3104/4072 samples | Loss: 0.00907 | Acc: 99.69% | Dice: 0.9926 | IoU: 0.9853 | Prec: 0.9924 | Rec: 0.9928
+
+27-03-2026 23:39:02 | Batch 801/1018 | Processed 3204/4072 samples | Loss: 0.00975 | Acc: 99.67% | Dice: 0.9921 | IoU: 0.9843 | Prec: 0.9919 | Rec: 0.9922
+
+27-03-2026 23:41:33 | Batch 826/1018 | Processed 3304/4072 samples | Loss: 0.00992 | Acc: 99.66% | Dice: 0.9919 | IoU: 0.9841 | Prec: 0.9918 | Rec: 0.9920
+
+27-03-2026 23:44:04 | Batch 851/1018 | Processed 3404/4072 samples | Loss: 0.01029 | Acc: 99.65% | Dice: 0.9917 | IoU: 0.9836 | Prec: 0.9916 | Rec: 0.9917
+
+27-03-2026 23:46:33 | Batch 876/1018 | Processed 3504/4072 samples | Loss: 0.01067 | Acc: 99.64% | Dice: 0.9914 | IoU: 0.9831 | Prec: 0.9913 | Rec: 0.9915
+
+27-03-2026 23:49:03 | Batch 901/1018 | Processed 3604/4072 samples | Loss: 0.01107 | Acc: 99.62% | Dice: 0.9911 | IoU: 0.9824 | Prec: 0.9910 | Rec: 0.9911
+
+27-03-2026 23:51:32 | Batch 926/1018 | Processed 3704/4072 samples | Loss: 0.01122 | Acc: 99.62% | Dice: 0.9910 | IoU: 0.9822 | Prec: 0.9908 | Rec: 0.9910
+
+27-03-2026 23:54:01 | Batch 951/1018 | Processed 3804/4072 samples | Loss: 0.01131 | Acc: 99.62% | Dice: 0.9909 | IoU: 0.9820 | Prec: 0.9908 | Rec: 0.9910
+
+27-03-2026 23:56:30 | Batch 976/1018 | Processed 3904/4072 samples | Loss: 0.01139 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9819 | Prec: 0.9907 | Rec: 0.9909
+
+27-03-2026 23:58:59 | Batch 1001/1018 | Processed 4004/4072 samples | Loss: 0.01140 | Acc: 99.61% | Dice: 0.9908 | IoU: 0.9819 | Prec: 0.9907 | Rec: 0.9909
+
+
+
+
+Overall Training Metrics: 
+Train loss: 0.01140 | Train accuracy: 99.6117% | Train Dice Score: 0.9908 | Train IoU Score: 0.9819 | Train Precision: 0.9907 | Train Recall: 0.9909
+
+28-03-2026 00:00:43 | Batch 1/127 | Processed 4/508 samples | Loss: 0.01829 | Acc: 99.28% | IoU: 0.9706 | Prec: 0.9687 | Rec: 0.9965
+
+28-03-2026 00:01:39 | Batch 26/127 | Processed 104/508 samples | Loss: 0.01247 | Acc: 99.56% | IoU: 0.9801 | Prec: 0.9831 | Rec: 0.9965
+
+28-03-2026 00:02:34 | Batch 51/127 | Processed 204/508 samples | Loss: 0.01254 | Acc: 99.56% | IoU: 0.9798 | Prec: 0.9833 | Rec: 0.9962
+
+28-03-2026 00:03:29 | Batch 76/127 | Processed 304/508 samples | Loss: 0.01256 | Acc: 99.56% | IoU: 0.9798 | Prec: 0.9834 | Rec: 0.9960
+
+28-03-2026 00:04:24 | Batch 101/127 | Processed 404/508 samples | Loss: 0.01316 | Acc: 99.53% | IoU: 0.9790 | Prec: 0.9825 | Rec: 0.9960
+
+28-03-2026 00:05:20 | Batch 126/127 | Processed 504/508 samples | Loss: 0.01304 | Acc: 99.54% | IoU: 0.9791 | Prec: 0.9825 | Rec: 0.9960
+
+
+
+
+Overall Test Metrics: 
+Test loss: 0.01304 | Test accuracy: 99.54% | Test IoU score: 0.9791 | Test Precision: 0.9825 | Test Recall: 0.9960
+
+Testing Log Metrics:
+28-03-2026 00:10:13 | Batch 1/127 | Processed 4/508 samples | Loss: 0.00981 | Acc: 99.67% | IoU: 0.9822 | Prec: 0.9879 | Rec: 0.9952
+
+28-03-2026 00:11:08 | Batch 26/127 | Processed 104/508 samples | Loss: 0.01085 | Acc: 99.63% | IoU: 0.9827 | Prec: 0.9877 | Rec: 0.9949
+
+28-03-2026 00:12:04 | Batch 51/127 | Processed 204/508 samples | Loss: 0.01044 | Acc: 99.64% | IoU: 0.9832 | Prec: 0.9881 | Rec: 0.9951
+
+28-03-2026 00:13:00 | Batch 76/127 | Processed 304/508 samples | Loss: 0.01057 | Acc: 99.64% | IoU: 0.9830 | Prec: 0.9877 | Rec: 0.9952
+
+28-03-2026 00:13:55 | Batch 101/127 | Processed 404/508 samples | Loss: 0.01077 | Acc: 99.63% | IoU: 0.9827 | Prec: 0.9875 | Rec: 0.9951
+
+28-03-2026 00:14:51 | Batch 126/127 | Processed 504/508 samples | Loss: 0.01061 | Acc: 99.64% | IoU: 0.9829 | Prec: 0.9876 | Rec: 0.9952
+
+
+
+
+Overall Testing Metrics: 
+Test loss: 0.01062 | Test accuracy: 99.64% | Test IoU score: 0.9828 | Test Precision: 0.9876 | Test Recall: 0.9952
+
+
+
+
+Overall Train/Val/Test loss and Iou: 
+Train loss: 0.01140 | Train IoU score: 0.9819 | Validation loss: 0.01061 | Validation IoU score: 0.9829 | Test loss: 0.01062 | Test IoU score: 0.9828 
+
+Train time on cpu: 0h 23m 35s
